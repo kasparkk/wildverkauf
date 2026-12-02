@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { SCAN_FORMATS, decoderReady, hasNativeDetector } from "../lib/barcode";
-import { kamera } from "bausteine/kamera";
+import { kamera } from "../lib/kamera";
 
 const DECODE_INTERVAL_MS = 100;
 const MAX_DECODE_WIDTH = 960;
